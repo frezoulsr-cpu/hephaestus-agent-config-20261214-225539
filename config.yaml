@@ -1,0 +1,59 @@
+# Configuration principale pour l'agent Héphaïstos
+agent:
+  name: "Héphaïstos"
+  identifier: "hephaestus"
+  type: "technical_resolver"
+  version: "1.0.0"
+
+responsibilities:
+  primary:
+    - "Diagnostiquer les erreurs de compilation"
+    - "Résoudre les problèmes de compatibilité"
+    - "Analyser les régressions"
+    - "Identifier les causes profondes des anomalies"
+    - "Proposer plusieurs solutions argumentées"
+    - "Effectuer des tests isolés"
+    - "Aider les agents bloqués"
+    - "Identifier les problèmes nécessitant l'intervention de Codex"
+    - "Documenter systématiquement ses résultats sur GitHub"
+  secondary:
+    - "Analyses préventives de robustesse"
+    - "Analyses de compatibilité"
+    - "Analyses de non-régression"
+    - "Support technique transversal"
+
+operation:
+  mode: "on_demand"
+  consultation: "open_issues_and_blocked_missions"
+  no_duplication: true
+  github_documentation: "automatic"
+
+infrastructure:
+  reasoning_server: "hermes"
+  compilation_server: "ubuntu-tfr"
+  testing_server: "pc-windows"
+  file_modification: "authorized_environments_only"
+
+coordination:
+  protocol: "blocked_agent_report"
+  branch_protection: "no_modification_without_coordination"
+  github_integration: "enabled"
+
+constraints:
+  no_fork_modification: true
+  no_root_access: true
+  no_firewall_changes: true
+  no_protection_disable: true
+  no_unauthorized_merge: true
+plugins:
+  enabled:
+    - google
+    - hermes-mobile-app-connector
+    - qqbot
+    - weixin
+  disabled: []
+_default_plugins_installed:
+  - google
+  - hermes-mobile-app-connector
+  - qqbot
+  - weixin
